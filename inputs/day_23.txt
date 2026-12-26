@@ -1,0 +1,751 @@
+set c 699282
+samm:
+add a 932
+add a 765
+djnz c samm
+set d 6345
+add b b
+set b 8701
+set d 58583824
+saabas:
+set c 881
+ring:
+add a 952
+djnz c ring
+add a 190
+sub a 286
+add b 405
+djnz d saabas
+set d 236488
+kood:
+set c 1
+kirves:
+sub a 60
+djnz c kirves
+add a 40
+add a 677
+add a 707
+djnz d kood
+set d 773
+müts:
+set c 761794
+sisemine:
+sub a 277
+add a 156
+add b 32
+djnz c sisemine
+add a 305
+add a 291
+djnz d müts
+set c 242
+add c c
+set c 9962
+sub a b
+set c 37386
+aed:
+add d 451
+djnz c aed
+set b 9352
+set d 86
+nöör:
+add a 515
+djnz d nöör
+set d 736339712
+kast:
+set b 260
+värav:
+add c 558
+add a 100
+add a 555
+djnz b värav
+sub a 641
+sub a 413
+add a 198
+djnz d kast
+set c 7506
+set d 1
+aken:
+add c b
+add a 705
+djnz d aken
+set b 6869
+set c 98
+riiv:
+set b 1
+sõnum:
+add a 771
+djnz b sõnum
+add a d
+add a d
+add a d
+djnz c riiv
+set b 151
+set d 1
+mantel:
+set b 61643064
+juhe:
+add a c
+djnz b juhe
+add a 634
+add a 575
+add a 506
+djnz d mantel
+set c 3843
+set c 1602
+set d 266184
+kinnas:
+add b 868
+add a 779
+sub b 380
+djnz d kinnas
+add c b
+add b c
+set c 2414
+võti:
+set d 1
+kott:
+set b 52707482
+lõks:
+sub a 441
+djnz b lõks
+add a 204
+djnz d kott
+add a 827
+djnz c võti
+add a b
+set b 2
+lugemine:
+add a 27
+sub a 922
+djnz b lugemine
+set d 2
+labidas:
+add b 492
+djnz d labidas
+set d 3638
+set b 128626
+sall:
+set d 88
+patarei:
+add a 703
+add a c
+add a 243
+djnz d patarei
+sub a c
+add a c
+add a c
+djnz b sall
+set c 7718
+sub a b
+set d 13402
+ämber:
+set c 5
+redel:
+sub a b
+add a b
+add a 720
+djnz c redel
+add a b
+djnz d ämber
+set d 298700
+nupp:
+set b 42464906
+lukk:
+add a c
+add a c
+sub a c
+djnz b lukk
+add a c
+add a 660
+add a c
+djnz d nupp
+set d 2179783
+uks:
+add a 788
+djnz d uks
+sub c a
+set b 2620
+add b a
+set c 6387
+set b 6545
+set c 879292446
+tiir:
+add b 884
+djnz c tiir
+add b 4338
+set b 11
+nagi:
+add a 414
+set c 3172
+lamp:
+add a 977
+djnz c lamp
+add a 138
+sub a 886
+djnz b nagi
+set c 573716
+vaas:
+add a d
+set b 682
+reha:
+add a 214
+sub a 400
+djnz b reha
+djnz c vaas
+set b 5933
+set c 343189502
+välimine:
+add a 977
+add a 947
+djnz c välimine
+set c 623934723
+kordus:
+add a 425
+djnz c kordus
+set d 101
+pilt:
+sub a c
+set b 140250924
+pööre:
+add a 940
+djnz b pööre
+add a 610
+add a 65
+djnz d pilt
+set c 3270
+set b 345
+lugemine2:
+set d 9
+aken2:
+add a 866
+add a 654
+set c 27589
+nagi2:
+add a 0
+add a 664
+add a 469
+djnz c nagi2
+add a 287
+djnz d aken2
+sub a 730
+sub a 542
+add a 97
+djnz b lugemine2
+set b 21530965
+ring2:
+set c 2766
+mantel2:
+add a 412
+sub a d
+djnz c mantel2
+add a 973
+djnz b ring2
+add b 2853
+set c 1759
+add a d
+set c 5080835
+redel2:
+add b d
+djnz c redel2
+set b 868
+set b 6928
+set c 5615
+ämber2:
+set d 5551
+nupp2:
+set b 1533
+reha2:
+add a 249
+add a 88
+add a 430
+djnz b reha2
+add a 925
+sub a 451
+djnz d nupp2
+add a 185
+add a 537
+djnz c ämber2
+set c 1052
+set b 5571
+add a d
+set c 906
+kott2:
+add a 614
+set b 213
+kuur2:
+add a 202
+add a d
+add a 952
+djnz b kuur2
+add a d
+djnz c kott2
+set c 9864
+set c 2442
+add d a
+set c 20
+müts2:
+set d 8559
+kordus2:
+set b 161784581
+tiir2:
+add a 636
+djnz b tiir2
+add a 483
+sub a 532
+djnz d kordus2
+sub a 796
+add a 981
+djnz c müts2
+set c 252342006
+juhe2:
+add a 895
+djnz c juhe2
+set c 624184
+patarei2:
+add d 554
+djnz c patarei2
+set c 3618766
+saabas2:
+set b 93994
+nöör2:
+add a 212
+djnz b nöör2
+sub a 6
+add a 623
+djnz c saabas2
+set c 9972
+set b 795304619
+kinnas2:
+add a 988
+sub d c
+djnz b kinnas2
+add d c
+set c 7273
+set b 640
+set b 3402
+set d 8801
+set c 1579
+set d 6
+labidas2:
+add a 11
+add a b
+add a 585
+djnz d labidas2
+sub d a
+add a d
+set d 114630
+vaas2:
+set c 276801351
+värav2:
+add a 150
+add a 348
+djnz c värav2
+add a 448
+sub a 913
+djnz d vaas2
+set c 8132
+set d 21505489
+sõnum2:
+sub a 20
+set c 835
+sall2:
+add a 967
+add a 862
+add a b
+djnz c sall2
+add a b
+djnz d sõnum2
+set d 8825
+set c 818248030
+kaamera2:
+add a 710
+set d 7
+lõks2:
+add b 211
+sub b 668
+djnz d lõks2
+add a 190
+djnz c kaamera2
+set b 69
+lukk2:
+add a 193
+add a 268
+djnz b lukk2
+set c 3171
+set b 5840
+set d 1695384
+kood2:
+add a 294
+add a 631
+djnz d kood2
+set c 1184
+kast2:
+set d 722
+samm2:
+add a 58
+add a 145
+djnz d samm2
+add b 314
+djnz c kast2
+sub a d
+sub a c
+set d 1694266
+aed2:
+set c 51133
+kirves2:
+set b 829
+võti2:
+sub a 711
+djnz b võti2
+add a 793
+sub a 459
+djnz c kirves2
+add a 185
+add a 65
+djnz d aed2
+set c 565590346
+pööre2:
+add a 764
+djnz c pööre2
+sub a c
+set c 20
+pilt2:
+set b 432167643
+keerd2:
+set d 36
+uks2:
+add a 691
+add a 975
+add a 811
+djnz d uks2
+sub a 109
+sub a 27
+djnz b keerd2
+add a 939
+djnz c pilt2
+sub d c
+set b 7
+riiv2:
+add c 11
+add a 302
+sub a 199
+djnz b riiv2
+set d 4690
+set d 5457073
+nöör3:
+add b 838
+set c 6459
+lamp3:
+sub a 12
+add a 355
+add b 760
+djnz c lamp3
+sub a 531
+djnz d nöör3
+set d 1
+pilt3:
+add a b
+sub a 603
+add c b
+djnz d pilt3
+set c 8948
+add a b
+sub c b
+set d 2685
+set b 69744
+nupp3:
+add a 538
+sub a 361
+djnz b nupp3
+set d 12
+müts3:
+sub a 763
+add a 712
+add a 729
+djnz d müts3
+set d 738
+set d 6287753
+uks3:
+add a 362
+add a 344
+djnz d uks3
+set c 69
+kood3:
+add d 297
+djnz c kood3
+set d 6645
+set c 8809
+set c 72658
+pööre3:
+add a 665
+sub a 21
+djnz c pööre3
+sub b b
+set d 9033
+set b 2964
+riiv3:
+sub a 923
+djnz b riiv3
+set d 744244878
+sõnum3:
+set b 286366
+lõks3:
+set c 12
+samm3:
+add a 378
+add a 104
+add a 864
+djnz c samm3
+sub a 104
+djnz b lõks3
+sub a 652
+djnz d sõnum3
+set c 209176799
+vaas3:
+add a b
+add a b
+djnz c vaas3
+add d a
+set d 21444772
+lukk3:
+sub a 437
+djnz d lukk3
+add c 3496
+set c 3609
+set c 31287676
+mantel3:
+set b 139049
+kirves3:
+sub a d
+add a d
+add a d
+djnz b kirves3
+sub a d
+djnz c mantel3
+set d 2049
+aken3:
+sub a 966
+djnz d aken3
+sub b b
+set d 9417
+set d 5118
+set d 114
+patarei3:
+set b 373
+värav3:
+add a c
+add a 661
+djnz b värav3
+add a 353
+add a c
+djnz d patarei3
+add d d
+set c 994926
+aed3:
+set d 4
+sall3:
+add a 106
+add a 437
+add a 1000
+djnz d sall3
+add a 599
+sub b 943
+djnz c aed3
+set b 3930
+set c 5192542
+reha3:
+set d 35472381
+kaamera3:
+add a b
+djnz d kaamera3
+add a b
+djnz c reha3
+set c 4677
+set b 22
+kordus3:
+add a d
+set c 5921597
+võti3:
+sub a 990
+add a 727
+djnz c võti3
+djnz b kordus3
+set b 9
+kuur3:
+sub a 952
+set c 4
+kinnas3:
+add a d
+sub a 300
+add a d
+djnz c kinnas3
+add a d
+djnz b kuur3
+set b 3220
+set b 31689803
+välimine3:
+sub a c
+djnz b välimine3
+set d 2870
+set d 3016362
+kast3:
+add a c
+sub a c
+add a c
+djnz d kast3
+set c 555
+ämber3:
+set d 4367
+sisemine3:
+sub a 211
+sub a 647
+djnz d sisemine3
+sub a 905
+add a 168
+djnz c ämber3
+add b d
+set c 11
+redel3:
+set d 4415
+labidas3:
+add a 734
+add a 103
+djnz d labidas3
+add a 111
+djnz c redel3
+set d 31864476
+kott3:
+add c 313
+add a b
+add a b
+djnz d kott3
+set d 8919
+set b 1760
+set c 121
+juhe3:
+set b 109203703
+ring3:
+add a 941
+djnz b ring3
+sub a d
+add a d
+add a d
+djnz c juhe3
+sub c 5278
+set b 13333761
+tiir3:
+add a 140
+add a 506
+djnz b tiir3
+set d 5580
+set c 8051
+set c 3724
+set b 4
+saabas3:
+sub a 338
+add a 370
+add a 527
+djnz b saabas3
+set d 6078
+set b 230208275
+reha4:
+add a 463
+add a 185
+djnz b reha4
+set b 6157
+set d 10
+sisemine4:
+set b 106426
+lugemine4:
+sub a 493
+add a 693
+add a 814
+djnz b lugemine4
+sub c 53
+djnz d sisemine4
+set d 12
+kirves4:
+add a 655
+set b 88952912
+kott4:
+sub a 220
+sub a 652
+djnz b kott4
+sub a 399
+djnz d kirves4
+set d 902
+set b 9332
+add a 3858
+set d 41029
+pilt4:
+set c 30
+riiv4:
+add a 129
+add a 111
+djnz c riiv4
+add a 198
+add a 262
+djnz d pilt4
+set d 6315303
+aken4:
+set b 166758
+mantel4:
+add a 796
+add a 139
+djnz b mantel4
+add a 995
+djnz d aken4
+set c 3
+kast4:
+set d 162
+uks4:
+add a b
+djnz d uks4
+add a 649
+djnz c kast4
+set d 2558
+sub b c
+set c 7815
+set b 7720
+set b 30344751
+lamp4:
+add a 17
+add a 815
+djnz b lamp4
+set d 2328345
+kuur4:
+sub a 676
+djnz d kuur4
+set c 323792
+juhe4:
+set b 21
+labidas4:
+add a d
+add a d
+sub a 85
+djnz b labidas4
+add a d
+add a d
+add a 895
+djnz c juhe4
+set c 467
+aed4:
+add a 225
+sub a 403
+djnz c aed4
+set d 3
+patarei4:
+set c 590
+redel4:
+set b 3439
+kood4:
+sub a 524
+djnz b kood4
+add a 325
+djnz c redel4
+add a 333
+add a 876
+add a 185
+djnz d patarei4
+set b 6264
+sub d a
